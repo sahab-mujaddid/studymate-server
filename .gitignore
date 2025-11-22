@@ -1,3 +1,3 @@
 node_modules
 .env
-smart-deals-deals-firebase-admin-key-json
+service-key.json
