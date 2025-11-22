@@ -6,6 +6,8 @@ const app = express();
 const port = 3000;
 app.use(cors());
 app.use(express.json());
+
+
 const uri = "mongodb+srv://model-db:RfFJOy1LFJsls4oV@cluster0.ecfwtp6.mongodb.net/?appName=Cluster0";
 const client = new MongoClient(uri, {
     serverApi: {
